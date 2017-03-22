@@ -1,0 +1,51 @@
+## Install
+
+```bash
+$ npm i light-ui --save
+```
+
+## Build config
+
+> use [css-modules](https://github.com/css-modules/css-modules) and [PostCSS](https://github.com/postcss/postcss)
+
+- install dependencies
+
+```bash
+# install css loader
+$ npm i style-loader css-loader --save-dev
+
+# install postcss & css-next & postcss-loader
+$ npm install postcss --save
+$ npm install postcss-cssnext --save
+$ npm install postcss-loader --save-dev
+```
+
+- use webpack as example
+
+```javascript
+// webpack config file
+
+// css loaders
+const cssLoaders = [
+  'style-loader',
+  'css-loader?modules&importLoaders=1&localIdentName=[name]__[local]___[hash:base64:5]',
+  'postcss-loader'
+];
+
+const webpackConfig = {
+  module: {
+    loaders: [
+      {
+        test: /\.css$/,
+        include: /light-ui/,
+        loaders: cssLoaders
+      }
+    ]
+  },
+  postcss: () => {
+    return [
+      require('postcss-cssnext')
+    ]
+  }
+};
+```
