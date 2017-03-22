@@ -1,6 +1,12 @@
-> Here is APIs of light-ui components.
+> APIs of light-ui components. Check [here](https://ecmadao.github.io/light-ui) to see online examples.
 
-### Button
+### Button Group
+
+Buttons, including Button, IconButton and FloatingActionButton, are all the extension of [BaseButton](https://github.com/ecmadao/light-ui/tree/master/components/react/Button/BaseButton) Component.
+
+#### [Button](https://github.com/ecmadao/light-ui/tree/master/components/react/Button/Button)
+
+> Normal button, can has left or right icon with text.
 
 ```javascript
 Button.propTypes = {
@@ -25,7 +31,9 @@ Button.propTypes = {
 };
 ```
 
-### IconButton
+#### [IconButton](https://github.com/ecmadao/light-ui/tree/master/components/react/Button/IconButton)
+
+> Similar with Button, but can only has icon, and much more smaller and light.
 
 ```javascript
 IconButton.propTypes = {
@@ -40,7 +48,9 @@ IconButton.propTypes = {
 };
 ```
 
-### FloatingActionButton
+#### [FloatingActionButton](https://github.com/ecmadao/light-ui/tree/master/components/react/Button/FloatingActionButton)
+
+> Google floating action button style
 
 ```javascript
 FloatingActionButton.propTypes = {
@@ -57,7 +67,7 @@ FloatingActionButton.propTypes = {
 
 ---
 
-### Input
+### [Input](https://github.com/ecmadao/light-ui/tree/master/components/react/Form/Input)
 
 ```javascript
 Input.propTypes = {
@@ -79,7 +89,9 @@ Input.propTypes = {
 };
 ```
 
-### InputGroup
+### [InputGroup](https://github.com/ecmadao/light-ui/tree/master/components/react/Form/InputGroup)
+
+> Combined Input & Tipso Components.
 
 `InputGroup` is special, which combined by `Input` Component (Main Input) and `Tipso` Component. `Tipso` Component accept any component to render in it.
 
@@ -114,7 +126,11 @@ render() {
 }
 ```
 
-### Selector
+### Selector Group
+
+Has tow style of Selector component: Selector and SelectorV2.
+
+#### [Selector](https://github.com/ecmadao/light-ui/tree/master/components/react/Form/Selector)
 
 > Traditional selector component, using raw HTML `<select/>` DOM
 
@@ -132,7 +148,7 @@ Selector.propTypes = {
 };
 ```
 
-### SelectorV2
+#### [SelectorV2](https://github.com/ecmadao/light-ui/tree/master/components/react/Form/SelectorV2)
 
 > Custom selector component
 
@@ -151,7 +167,7 @@ SelectorV2.propTypes = {
 };
 ```
 
-### Textarea
+### [Textarea](https://github.com/ecmadao/light-ui/tree/master/components/react/Form/Textarea)
 
 ```javascript
 Textarea.propTypes = {
@@ -165,7 +181,7 @@ Textarea.propTypes = {
 
 ---
 
-### Loading
+### [Loading](https://github.com/ecmadao/light-ui/tree/master/components/react/Modal/Loading)
 
 ```javascript
 Loading.propTypes = {
@@ -178,7 +194,7 @@ Loading.propTypes = {
 };
 ```
 
-### PortalModal
+### [PortalModal](https://github.com/ecmadao/light-ui/tree/master/components/react/Modal/PortalModal)
 
 > Check [here](https://github.com/tajo/react-portal) to see more detail about `Portal`
 
@@ -195,7 +211,19 @@ PortalModal.propTypes = {
 };
 ```
 
-### ShortMessage
+---
+
+### ShortMessage Group
+
+Has two components, wrote in react and raw javascript.
+
+#### [ShortMessage](https://github.com/ecmadao/light-ui/tree/master/components/react/Modal/ShortMessage)
+
+> Wrote in react.
+
+```javascript
+import { ShortMessage } from 'light-ui';
+```
 
 ```javascript
 ShortMessage.propTypes = {
@@ -205,9 +233,22 @@ ShortMessage.propTypes = {
 };
 ```
 
+#### [ShortMessage](https://github.com/ecmadao/light-ui/tree/master/components/raw/Modal/ShortMessage)
+
+> Wrote in raw javascript.
+
+```javascript
+import { ShortMessage } from 'light-ui/raw';
+
+const Message = new ShortMessage(3000); // set 3s as expire time.
+
+Message.remove(); // remove exist message
+Message.show('This is SMS');
+```
+
 ---
 
-### Tipso
+### [Tipso](https://github.com/ecmadao/light-ui/tree/master/components/react/Tipso/Tipso)
 
 `Tipso` is the extension of `BaseTipso` Component. It accept a children to render as `Tipso` trigger, and you can use `hover`, `click` or `focus` as trigger func.
 
@@ -250,7 +291,7 @@ render() {
 
 ---
 
-### InfoCard
+### [InfoCard](https://github.com/ecmadao/light-ui/tree/master/components/react/Card/InfoCard)
 
 ```javascript
 InfoCard.propTypes = {
@@ -276,7 +317,7 @@ InfoCard.propTypes = {
 };
 ```
 
-### CardGroup
+### [CardGroup](https://github.com/ecmadao/light-ui/tree/master/components/react/Card/CardGroup)
 
 You can render multiply `InfoCard` in `CardGroup`. Also, you can render any amount of `CardGroup` in `CardGroup` itself.
 
@@ -295,7 +336,7 @@ CardGroup.propTypes = {
 
 ---
 
-### Label
+### [Label](https://github.com/ecmadao/light-ui/tree/master/components/react/Others/Label)
 
 `Label` likes `Button`, but it can only has left icon, and much more smaller than `Button`
 
@@ -313,7 +354,7 @@ Label.propTypes = {
 };
 ```
 
-### Switcher
+### [Switcher](https://github.com/ecmadao/light-ui/tree/master/components/react/Others/Switcher)
 
 ```javascript
 Switcher.propTypes = {
