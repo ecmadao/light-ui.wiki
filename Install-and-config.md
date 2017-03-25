@@ -54,7 +54,7 @@ const webpackConfig = {
 
 ```javascript
 // use react component
-import { Button } from 'light-ui';
+import { Button, ShortMessage } from 'light-ui';
 
 // or use component wrote in raw javascript (only support ShortMessage and Message now)
 import { ShortMessage, Message } from 'light-ui/lib/raw';
