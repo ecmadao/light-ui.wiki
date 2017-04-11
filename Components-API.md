@@ -362,6 +362,7 @@ Switcher.propTypes = {
   checked: PropTypes.bool,
   disabled: PropTypes.bool,
   onChange: PropTypes.func,
-  size: PropTypes.string // normal or mini
+  size: PropTypes.string, // normal or mini
+  version: PropTypes.string // UI version, support "v1", "v2" or "v3", default "v1"
 };
 ```
