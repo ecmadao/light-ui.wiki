@@ -366,3 +366,26 @@ Switcher.propTypes = {
   version: PropTypes.string // UI version, support "v1", "v2" or "v3", default "v1"
 };
 ```
+### [Slider](https://ecmadao.github.io/light-ui/?selectedKind=Others&selectedStory=basical&full=0&down=1&left=1&panelRight=0&downPanel=kadirahq%2Fstorybook-addon-actions%2Factions-panel)
+
+Support single value slider and Range selector.
+
+```javascript
+Slider.propTypes = {
+  className: PropTypes.string,
+  // support custom tip DOM,
+  // or you can only format the value.
+  tipFormatter: PropTypes.func,
+  min: PropTypes.number,
+  max: PropTypes.number,
+  // if you pass value as a single number, Slider will be a single selector
+  // or pass it a array to support range select.
+  value: PropTypes.oneOfType([
+    PropTypes.number,
+    PropTypes.array
+  ]),
+  minRange: PropTypes.number,
+  color: PropTypes.string,
+  onChange: PropTypes.func
+};
+```
