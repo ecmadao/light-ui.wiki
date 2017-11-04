@@ -4,6 +4,16 @@
 $ npm i light-ui --save
 ```
 
+## Play in local
+
+```bash
+$ git clone git@github.com:ecmadao/light-ui.git
+$ cd light-ui
+$ npm i
+$ npm i react-dom@15.6.0 react@15.6.0 create-react-class@15.6.0
+$ npm run storybook
+```
+
 ## Build config
 
 > use [css-modules](https://github.com/css-modules/css-modules) and [PostCSS](https://github.com/postcss/postcss)
